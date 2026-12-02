@@ -63,9 +63,6 @@ npm ci
 npm start
 ```
 
-A aplicação abrirá em `http://localhost:3000/`
-
-
 ## 👥 Equipe
 
 - **[Maria Clara Cavalcante Costa]**
