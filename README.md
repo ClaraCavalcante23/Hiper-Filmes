@@ -53,15 +53,7 @@ Trabalho final da disciplina **Front-end Frameworks** do curso de Análise e Des
 - Node.js (v20 ou superior)
 - NPM ou Yarn
 
-### Instalação
-```bash
 
-# No terminal, abra a pasta que contém package.json
-
-npm ci
-
-npm start
-```
 
 ## 👥 Equipe
 
