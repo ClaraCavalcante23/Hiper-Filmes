@@ -69,9 +69,6 @@ A aplicação abrirá em `http://localhost:3000/`
 ## 👥 Equipe
 
 - **[Maria Clara Cavalcante Costa]**
-- **[Luiz Eduardo Ferreira Neto]** 
-- **[Carla Gabriely Sousa Neves]** 
-- **[Fabrício Jose Lira Silva]** 
 
 ## 📝 Licença
 
